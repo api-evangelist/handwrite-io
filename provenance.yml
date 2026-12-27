@@ -92,6 +92,9 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -104,7 +107,7 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -173,6 +176,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/handwrite-io-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -204,15 +213,27 @@ artifacts:
   overlays/handwrite-io-handwriting-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/handwrite-io-handwriting-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/handwrite-io-orders-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/handwrite-io-orders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/handwrite-io-send-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/handwrite-io-send-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/handwrite-io-stationery-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/handwrite-io-stationery-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/handwrite-io-packages.yml:
     method: searched
     evidence: declared in the artifact
